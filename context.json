@@ -987,5 +987,7 @@
   "roads_region_in_country": "A US state and its country, e.g. California, United States",
   "roads_delete_title": "Road data settings (fills GPS gaps such as tunnels along OpenStreetMap roads)",
   "roads_delete_text": "Road data settings (fills GPS gaps such as tunnels along OpenStreetMap roads)",
-  "premium_roads": "Premium notice in the road data settings"
+  "premium_roads": "Premium notice in the road data settings",
+  "route_gap_along_roads": "Trip map legend, under the note about dotted lines where GPS was lost",
+  "route_gap_roads_missing": "Trip map legend: suggests downloading road data for a country or region (%1$s), with a Download button"
 }

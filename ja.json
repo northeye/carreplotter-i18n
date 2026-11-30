@@ -1169,5 +1169,7 @@
   "roads_region_in_country": "%1$s（%2$s）",
   "roads_delete_title": "道路のデータを削除しますか？",
   "roads_delete_text": "道路に沿って描いた区間は、そのまま残ります。",
-  "premium_roads": "GPS の途切れを道路に沿って描く機能は、プレミアムプランで利用できます。"
+  "premium_roads": "GPS の途切れを道路に沿って描く機能は、プレミアムプランで利用できます。",
+  "route_gap_along_roads": "一部は、走った距離に合う道路に沿って描いています（道路のデータ © OpenStreetMap contributors、ODbL）。",
+  "route_gap_roads_missing": "%1$s の道路のデータがあれば、道路に沿って描けます。"
 }

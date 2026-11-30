@@ -1186,5 +1186,7 @@
   "roads_region_in_country": "%1$s, %2$s",
   "roads_delete_title": "Delete road data?",
   "roads_delete_text": "Routes that were already drawn along roads stay as they are.",
-  "premium_roads": "Drawing GPS gaps along roads is available with Premium."
+  "premium_roads": "Drawing GPS gaps along roads is available with Premium.",
+  "route_gap_along_roads": "Some of these are drawn along the roads that match the distance driven (road data © OpenStreetMap contributors, ODbL).",
+  "route_gap_roads_missing": "With the road data for %1$s, these could be drawn along the roads."
 }
