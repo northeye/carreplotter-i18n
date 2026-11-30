@@ -1189,5 +1189,6 @@
   "premium_roads": "Drawing GPS gaps along roads is available with Premium.",
   "route_gap_along_roads": "Some of these are drawn along the roads that match the distance driven (road data © OpenStreetMap contributors, ODbL).",
   "route_gap_roads_missing": "With the road data for %1$s, these could be drawn along the roads.",
-  "replay_no_position": "No GPS position yet or anymore (for example in an underground car park). Shown at the nearest recorded position"
+  "replay_no_position": "No GPS position yet or anymore (for example in an underground car park). Shown at the nearest recorded position",
+  "replay_parking": "No GPS position (for example in an underground car park). Moved by the distance driven, between where the previous trip lost GPS and where this one got it (or between this trip and the next)"
 }
