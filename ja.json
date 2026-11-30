@@ -1173,5 +1173,6 @@
   "route_gap_along_roads": "一部は、走った距離に合う道路に沿って描いています（道路のデータ © OpenStreetMap contributors、ODbL）。",
   "route_gap_roads_missing": "%1$s の道路のデータがあれば、道路に沿って描けます。",
   "replay_no_position": "GPS の位置がない間です（地下駐車場など）。いちばん近い記録した位置に出しています",
-  "replay_parking": "GPS の位置がない間です（地下駐車場など）。前の走行で GPS が切れた位置と、この走行で取れた位置（または次の走行）の間を、走った距離で動かしています"
+  "replay_parking": "GPS の位置がない間です（地下駐車場など）。前の走行で GPS が切れた位置と、この走行で取れた位置（または次の走行）の間を、走った距離で動かしています",
+  "about_road_data": "道路のデータ（© OpenStreetMap contributors）"
 }

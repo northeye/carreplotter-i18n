@@ -991,5 +991,6 @@
   "route_gap_along_roads": "Trip map legend, under the note about dotted lines where GPS was lost",
   "route_gap_roads_missing": "Trip map legend: suggests downloading road data for a country or region (%1$s), with a Download button",
   "replay_no_position": "Replay note under the gauges, shown before the first or after the last GPS fix of a trip",
-  "replay_parking": "Replay note under the gauges when the car marker is moved inside a car park without GPS, linking to the previous or next trip"
+  "replay_parking": "Replay note under the gauges when the car marker is moved inside a car park without GPS, linking to the previous or next trip",
+  "about_road_data": "About screen: button opening the OpenStreetMap copyright and license page (road data used to draw GPS gaps)"
 }
